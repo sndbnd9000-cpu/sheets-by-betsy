@@ -1,0 +1,18 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.token
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Backups & logs
+*.bak
+*.log
+
+# macOS
+.DS_Store
